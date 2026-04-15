@@ -1,2 +1,2 @@
-# ismail-portfolio
-about ismail
+# personal-portfolio
+my personal portfolio as a pursuing Full stack developer
